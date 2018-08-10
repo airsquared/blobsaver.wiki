@@ -15,3 +15,4 @@
 1. Go to [theiphonewiki.com/wiki/Beta_Firmware](https://theiphonewiki.com/wiki/Beta_Firmware)
 2. Click on the firmware you want to save beta blobs for
 3. Find the firmware you want to save blobs for
+4. Find and copy/paste in the information.
