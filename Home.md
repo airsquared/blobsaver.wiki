@@ -6,3 +6,4 @@ Welcome to the blobsaver wiki!
 ## [Automatically saving blobs to the cloud\(Dropbox, Google Drive, iCloud\)](https://github.com/airsquared/blobsaver/wiki/Automatically-saving-blobs-to-the-cloud\(Dropbox,-Google-Drive,-iCloud\))
 ## [Running it on system startup](https://github.com/airsquared/blobsaver/wiki/Running-on-system-startup)
 ## [For which OS does it work?](https://github.com/airsquared/blobsaver/wiki/For-which-OS-does-it-work%3F)
+## [How do I get a Crash Log?](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-Crash-Log%3F)
