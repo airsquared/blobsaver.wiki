@@ -1,3 +1,5 @@
+blobsaver v2.2 will have proper `.app`s and `.exe`s so this process will be easier when it comes out.
+
 # macOS
 Create a file called `com.airsquared.blobsaver.plist` in the folder `~/Library/LaunchAgents` and put the following inside(replace `PUT PATH TO JAR HERE` with the path to the jar:
 ```<?xml version="1.0" encoding="UTF-8"?>
