@@ -1,5 +1,5 @@
 # macOS
-Simply go to System Preferences > Users & Groups(and go to your user) > Login Items and add blobsaver to the list. (cannot use `.jar` file for this)
+Simply go to System Preferences > Users & Groups > Login Items and add blobsaver to the list. (cannot use `.jar` file for this)
 
 # Windows
 Press Windows Key + R to open the "Run" dialog, and type `shell:startup`. Now just put a shortcut to blobsaver in the folder that shows up. (cannot use `.jar` file for this)
