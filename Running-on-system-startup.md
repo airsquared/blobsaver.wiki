@@ -1,30 +1,10 @@
-Note: blobsaver v2.2 will have proper `.app`s and `.exe`s so this process will be easier when it comes out.
-
 # macOS
-Create a file called `com.airsquared.blobsaver.plist` in the folder `~/Library/LaunchAgents` and put the following inside(replace `PUT PATH TO JAR HERE` with the path to the jar:
-```<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-	<key>Label</key>
-	<string>blobsaver</string>
-	<key>ProgramArguments</key>
-	<array>
-		<string>java</string>
-		<string>-jar</string>
-		<string>PUT PATH TO JAR HERE</string>
-	</array>
-	<key>RunAtLoad</key>
-	<true/>
-</dict>
-</plist>
-```
+Simply go to System Preferences > Users & Groups > Login Items and add blobsaver to the list. (cannot use `.jar` file for this)
 
 # Windows
-Create a file called `blobsaver.bat` in the startup folder and put the following inside(replace `PUT PATH TO JAR HERE` with the path to the jar, keep the quotes):
-```
-java -jar "PUT PATH TO JAR HERE"
-```
+Press Windows Key + R to open the "Run" dialog, and type `shell:startup`. Now just put a shortcut to blobsaver in the folder that shows up. (cannot use `.jar` file for this)
 
 # Linux
-Depends on distribution, look it up.
+It depends on your distribution, so you'll have to look it up.
+ - [Ubuntu](https://askubuntu.com/questions/99232/how-to-make-a-jar-file-run-on-startup-and-when-you-log-out)
+ - [Raspberry Pi(Raspbian)](https://raspberrypi.stackexchange.com/questions/13034/executing-a-jar-file-when-raspberry-boots-up)
