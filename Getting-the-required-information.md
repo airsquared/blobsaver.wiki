@@ -1,3 +1,5 @@
+As of v2.2, blobsaver can read this information directly from your device on macOS and Linux.
+
 ## ECID
 1. Connect your device to your computer.
 2. Open iTunes and open the "Summary" tab 
