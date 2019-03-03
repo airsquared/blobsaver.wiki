@@ -1,0 +1,1 @@
+This wiki page has now been moved [here](https://github.com/airsquared/blobsaver/wiki/Automatically-saving-blobs-to-the-cloud).
