@@ -19,3 +19,5 @@ Welcome to the blobsaver wiki!
 
 
 ## Troubleshooting
+
+* ['JRELoadError' when trying to launch the application](https://github.com/airsquared/blobsaver/wiki/'JRELoadError'-when-trying-to-launch-the-application)
