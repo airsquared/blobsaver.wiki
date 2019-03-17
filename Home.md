@@ -25,3 +25,5 @@ Welcome to the blobsaver wiki!
 * [Making sure you have the right Java version](https://github.com/airsquared/blobsaver/wiki/Making-sure-you-have-the-right-Java-version)
 
 * ['JRELoadError' when trying to launch the application](https://github.com/airsquared/blobsaver/wiki/'JRELoadError'-when-trying-to-launch-the-application)
+
+* ['JavaFX is not installed' when trying to launch the application](https://github.com/airsquared/blobsaver/wiki/'JavaFX-is-not-installed'-when-trying-to-launch-the-application)
