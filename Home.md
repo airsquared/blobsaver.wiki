@@ -17,6 +17,8 @@ Welcome to the blobsaver wiki!
 
 * [How do I get a Crash Log?](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-Crash-Log%3F)
 
+* [Installing Java](https://github.com/airsquared/blobsaver/wiki/Installing-Java)
+
 
 ## Troubleshooting
 
