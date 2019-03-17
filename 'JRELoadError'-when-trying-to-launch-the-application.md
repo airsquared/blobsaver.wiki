@@ -1,0 +1,3 @@
+Check [here](https://github.com/airsquared/blobsaver/wiki/Making-sure-you-have-the-right-Java-version) to make sure you have the right version of Java installed.
+
+If this doesn't fix the error, please create a new [Github Issue](https://github.com/airsquared/blobsaver/issues/new/choose) or [PM me](https://www.reddit.com//message/compose?to=01110101_00101111&subject=Blobsaver+Feedback) on Reddit. Make sure to include the output of `java -version`.
