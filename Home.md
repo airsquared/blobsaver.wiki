@@ -13,11 +13,11 @@ Welcome to the blobsaver wiki!
 
 * [Running it on system startup](https://github.com/airsquared/blobsaver/wiki/Running-on-system-startup)
 
-* [What devices does it support?](https://github.com/airsquared/blobsaver/wiki/What-devices-does-it-support%3F)
-
-* [How do I get a Crash Log?](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-Crash-Log%3F)
+* [How do I get a Debug Log?](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-Crash-Log%3F)
 
 * [Installing Java](https://github.com/airsquared/blobsaver/wiki/Installing-Java)
+
+* [What devices does it support?](https://github.com/airsquared/blobsaver/wiki/What-devices-does-it-support%3F)
 
 
 ## Troubleshooting
