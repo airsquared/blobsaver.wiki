@@ -1,5 +1,5 @@
 1. Make sure you have Java installed([tutorial](https://github.com/airsquared/blobsaver/wiki/Installing-Java)).
-2. Open the terminal and entering `java -version`.
+2. Open the terminal and entering `java -d64 -version`.
 
 For me it outputs(it could be different for you):
 ```
@@ -7,6 +7,8 @@ java version "1.8.0_202"
 Java(TM) SE Runtime Environment (build 1.8.0_202-b08)
 Java HotSpot(TM) 64-Bit Server VM (build 25.202-b08, mixed mode)
 ```
-The output could be different for you, all you need to do is make sure `1.8.0` is somewhere on the first line(the numbers after the underscore don't matter).
+This output could be different for you.
+* Make sure your java version is `1.8.0` (Java 8), Java 9 and higher is not supported at this time.
+* If it says `This java instance does not support a 64-bit JVM`, make sure you installed **64-bit** Java (the online installer may not always install 64-bit Java, try the offline installer)
 
 3. If you don't, install Java again using [this](https://github.com/airsquared/blobsaver/wiki/Installing-Java) tutorial. (you can install this alongside your existing Java installation and it shouldn't cause any problems)
