@@ -1,4 +1,4 @@
-1. Make sure you have Java installed ([how to install Java](https://github.com/airsquared/blobsaver/wiki/Installing-Java)).
+1. Make sure you have Java installed. ([how to install Java](https://github.com/airsquared/blobsaver/wiki/Installing-Java))
 2. Open the terminal or command prompt and enter `java -d64 -version`.
 
 It will output something like:
