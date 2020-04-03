@@ -1,4 +1,4 @@
-The easiest way to install Java using is using the Oracle Java [installer](https://java.com/en/download/manual.jsp) that works on all platforms. Make sure you install **64-bit** Java. On Windows: the online installer may not always install 64-bit Java, try the offline installer if the online one doesn't work.
+The easiest way to install Java using is using the Oracle Java [installer](https://java.com/en/download/manual.jsp) that works on all platforms. Make sure you install **64-bit** Java. On Windows: the online installer **will not** install 64-bit Java, use the offline 64-bit installer.
 
 #
 
