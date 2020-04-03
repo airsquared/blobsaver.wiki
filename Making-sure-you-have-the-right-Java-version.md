@@ -1,7 +1,7 @@
-1. Make sure you have Java installed([tutorial](https://github.com/airsquared/blobsaver/wiki/Installing-Java)).
-2. Open the terminal and entering `java -d64 -version`.
+1. Make sure you have Java installed ([how to install Java](https://github.com/airsquared/blobsaver/wiki/Installing-Java)).
+2. Open the terminal or command prompt and enter `java -d64 -version`.
 
-For me it outputs(it could be different for you):
+It will output something like:
 ```
 java version "1.8.0_202"
 Java(TM) SE Runtime Environment (build 1.8.0_202-b08)
