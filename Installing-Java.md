@@ -1,13 +1,11 @@
-The easiest way to install Java using a GUI is using the Oracle Java [installer](https://java.com/inc/BrowserRedirect1.jsp)(works on all platforms).
+The easiest way to install Java using is using the Oracle Java [installer](https://java.com/inc/BrowserRedirect1.jsp) that works on all platforms. Make sure you install **64-bit** Java. On Windows: the online installer may not always install 64-bit Java, try the offline installer if the online one doesn't work.
 
-You can also use [Homebrew](https://brew.sh) on macOS:
+#
 
-    brew cask install java8
-
-or `apt` on Linux:
+Or you can use `apt` on Linux:
 
     sudo apt-get install openjdk-8-jdk openjfx
 
-or `yum` on Linux:
+#
 
-Follow [this](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-centos-and-fedora/#install-oracle-java-8-jdk) guide on installing Oracle Java 8 with `yum`. (the tutorial is for Java version `8u161`, but use `8u202` instead)
+If you are not installing Oracle Java, make sure you install a JRE/JDK that includes JavaFX or OpenJFX.
