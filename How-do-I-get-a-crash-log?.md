@@ -1,1 +1,1 @@
-This wiki page has now been moved [here](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-Debug-Log%3F).
+This wiki page has now been moved [here](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-debug-log%3F).
