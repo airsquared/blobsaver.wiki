@@ -13,7 +13,7 @@ Welcome to the blobsaver wiki!
 
 * [Running it on system startup](https://github.com/airsquared/blobsaver/wiki/Running-on-system-startup)
 
-* [How do I get a Debug Log?](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-Debug-Log%3F)
+* [How do I get a debug log?](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-debug-log%3F)
 
 * [Installing Java](https://github.com/airsquared/blobsaver/wiki/Installing-Java)
 
