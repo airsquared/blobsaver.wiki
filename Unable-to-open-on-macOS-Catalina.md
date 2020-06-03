@@ -6,4 +6,4 @@ If this still doesn't work you can also manually remove the quarantine attribute
 
     xattr -r -d com.apple.quarantine /Applications/blobsaver.app
 
-**Note:** Removing blobsaver from quarantine will make it vulnerable to COVID-19 /s
+**Note:** Removing blobsaver from quarantine might expose it to COVID-19 /s
