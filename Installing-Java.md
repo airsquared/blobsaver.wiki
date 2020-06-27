@@ -10,4 +10,4 @@ Or you can use `apt` on Linux:
 
 #
 
-If you are not installing Oracle Java, make sure you install a JRE/JDK that includes JavaFX or OpenJFX.
+If you are not installing Oracle Java, make sure you install a JRE/JDK that includes JavaFX/OpenJFX like [Azul Zulu](https://www.azul.com/downloads/zulu-community/?architecture=x86-64-bit&package=jre-fx).
