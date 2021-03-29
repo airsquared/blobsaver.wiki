@@ -12,3 +12,7 @@ This output could be different for you.
 * If it says `This java instance does not support a 64-bit JVM`, make sure you installed **64-bit** Java. (the online installer **does not** install 64-bit Java, use the offline 64-bit installer)
 
 3. If you don't, install Java again using [this](https://github.com/airsquared/blobsaver/wiki/Installing-Java) tutorial. (you can install this alongside your existing Java installation and it shouldn't cause any problems)
+
+-------
+
+If you are still having problems, you can also try the v3.0 beta [here](https://github.com/airsquared/blobsaver/discussions/242), which includes Java so you won't need to install it yourself.
