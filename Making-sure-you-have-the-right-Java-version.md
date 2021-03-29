@@ -15,4 +15,4 @@ This output could be different for you.
 
 -------
 
-If you are still having problems, you can also try the v3.0 beta [here](https://github.com/airsquared/blobsaver/discussions/242), which includes Java so you won't need to install it yourself.
+If you are still having problems, you can also try the v3.0 beta [here](https://github.com/airsquared/blobsaver/discussions/242), which includes Java so you won't need to install it separately.
