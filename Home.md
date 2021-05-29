@@ -15,8 +15,6 @@ Welcome to the blobsaver wiki!
 
 * [How do I get a debug log?](https://github.com/airsquared/blobsaver/wiki/How-do-I-get-a-debug-log%3F)
 
-* [Installing Java](https://github.com/airsquared/blobsaver/wiki/Installing-Java)
-
 * [What devices does it support?](https://github.com/airsquared/blobsaver/wiki/What-devices-does-it-support%3F)
 
 
