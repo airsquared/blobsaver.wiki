@@ -22,10 +22,4 @@ Welcome to the blobsaver wiki!
 
 ## Troubleshooting
 
-* [Making sure you have the right Java version](https://github.com/airsquared/blobsaver/wiki/Making-sure-you-have-the-right-Java-version)
-
 * [Unable to open on macOS Catalina due to unidentified developer](https://github.com/airsquared/blobsaver/wiki/Unable-to-open-on-macOS-Catalina)
-
-* ['JRELoadError' when trying to launch the application](https://github.com/airsquared/blobsaver/wiki/'JRELoadError'-when-trying-to-launch-the-application)
-
-* ['JavaFX is not installed' when trying to launch the application](https://github.com/airsquared/blobsaver/wiki/'JavaFX-is-not-installed'-when-trying-to-launch-the-application)
