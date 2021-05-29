@@ -11,3 +11,6 @@ blobsaver can be installed from releases like the other OS's for 64-bit x86 mach
 You may get an error about being unable to load native libraries when trying to read from device.
 1. Make sure you have libimobiledevice and libirecovery installed.
 2. The libraries might be installed as `libimobiledevice-1.0.so` instead of `libimobiledevice.so` or `libirecovery-1.0.so` instead of `libirecovery.so`. If so, you can create a symlink. For example: `ln -s /usr/lib/libimobiledevice-1.0 /usr/lib/libimobiledevice.so` or `ln -s /usr/lib/libirecovery-1.0 /usr/lib/libirecovery.so`.
+
+## What if I don't have/want systemd?
+Most distributions come with systemd, but if you prefer not to use systemd for saving blobs automatically in the background you can set it up using something like cron instead. Once you have your auto-save settings set up with your devices enabled, set it up using cron or something else to call blobsaver with the `--background-autosave` argument at the interval you want. `/path/to/blobsaver --background-autosave`. 
