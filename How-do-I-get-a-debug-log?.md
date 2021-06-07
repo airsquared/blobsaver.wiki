@@ -4,3 +4,5 @@ Usually when there is an error, the log is automatically copied to your clipboar
 2. Click **Options** > **Debug Log** in the menu
 3. Select all and copy it to your clipboard
 4. And paste it to your **Github** or **Reddit** Issue
+
+If nothing shows up in the debug log after the error, you may have to try the action again with the debug log open first to get a log.
