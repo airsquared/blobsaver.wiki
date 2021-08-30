@@ -1,7 +1,7 @@
 ## Reading from device
 You may get an error about being unable to load native libraries when trying to read from device.
 1. Make sure you have libimobiledevice and libirecovery installed.
-2. The libraries might be installed as `libimobiledevice-1.0.so` instead of `libimobiledevice.so` or `libirecovery-1.0.so` instead of `libirecovery.so`. If so, you can create a symlink. For example: `ln -s /usr/lib/libimobiledevice-1.0 /usr/lib/libimobiledevice.so` or `ln -s /usr/lib/libirecovery-1.0 /usr/lib/libirecovery.so`.
+2. The libraries might be installed under a different directory that blobsaver hasn't detected. If the libraries are installed but you are still getting an error, try symlinking them to `/usr/lib`. For example, `ln -s /path/to/libimobiledevice.so /usr/lib`.
 
 ## For ARM
 blobsaver can be installed from releases like the other OS's for 64-bit x86 machines. If you're using a Raspberry Pi or any other architecture, you will need to compile blobsaver yourself.
