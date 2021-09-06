@@ -18,4 +18,4 @@ Welcome to the blobsaver wiki!
 
 ## Troubleshooting
 
-* [Unable to open on macOS Catalina due to unidentified developer](https://github.com/airsquared/blobsaver/wiki/Unable-to-open-on-macOS-Catalina)
+* [Unable to open on macOS due to unidentified developer](https://github.com/airsquared/blobsaver/wiki/Unable-to-open-on-macOS)
