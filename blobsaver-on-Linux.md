@@ -4,7 +4,7 @@ You may get an error about being unable to load native libraries when trying to 
 2. The libraries might be installed under a different directory that blobsaver hasn't detected. If the libraries are installed but you are still getting an error, try symlinking them to `/usr/lib`. For example, `ln -s /path/to/libimobiledevice.so /usr/lib`.
 
 ## For ARM
-blobsaver can be installed from releases like the other OS's for 64-bit x86 machines. If you're using a Raspberry Pi or any other architecture, you will need to compile blobsaver yourself.
+blobsaver can be installed from releases for Linux 64-bit x86 machines. If you're using a Raspberry Pi or any other architecture, you will need to compile blobsaver yourself.
 1. Download the source code for the release you want. I would recommend using the source code of the latest release instead of downloading the latest commit, which may contain bugs.
 2. Download tsschecker for your architecture from [here](https://github.com/1Conan/tsschecker/releases) and replace the file in `dist/linux/tsschecker` with your tsschecker compiled for ARM.
 3. Install JDK 18 for your computer.
