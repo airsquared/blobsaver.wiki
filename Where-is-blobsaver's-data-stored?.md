@@ -1,0 +1,17 @@
+macOS:
+
+```
+~/Library/Preferences/airsquared.blobsaver.app.plist
+```
+Windows:
+In the registry under
+```
+HKEY_CURRENT_USER\Software\JavaSoft\Prefs
+```
+Linux:
+```
+~/.java/.userPrefs
+```
+
+
+If you're unable to find it, find where does the Java Preferences API store preferences on your OS.
