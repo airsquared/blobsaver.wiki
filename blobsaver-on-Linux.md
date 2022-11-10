@@ -11,5 +11,8 @@ blobsaver can be installed from releases for Linux 64-bit x86 machines. If you'r
 4. Install the libraries `libimobiledevice` and `libirecovery`, which should be in your distribution's default repositories.
 5. Run `./gradlew build` in the root of the repository and you should have the the compiled files in the directory `build/distributions`
 
-## What if I don't have/want systemd?
-Most distributions come with systemd, but if you prefer not to use systemd for saving blobs automatically in the background you can set it up using something like cron instead. Once you have your auto-save settings set up with your devices enabled, set up cron or something else to call blobsaver with the `--background-autosave` argument at the interval you want. `/path/to/blobsaver --background-autosave`. 
+## Auto-saving blobs in the background
+
+On Linux, blobsaver uses systemd timers to save blobs. Most distributions come with systemd, but if you prefer not to use systemd for saving blobs automatically in the background you can set it up using something like cron instead. Once you have your auto-save settings set up with your devices enabled, set up cron or something else to call blobsaver with the `--background-autosave` argument at the interval you want. `/path/to/blobsaver --background-autosave`. 
+
+If you get the error `Failed to execute child process "dbus-launch"`, you need to install it. On Debian-based systems like Ubuntu, it can be installed with `apt install x11-dbus`.
