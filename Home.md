@@ -21,3 +21,4 @@ Welcome to the blobsaver wiki!
 ## Troubleshooting
 
 * [Unable to open on macOS due to unidentified developer](https://github.com/airsquared/blobsaver/wiki/Unable-to-open-on-macOS)
+* [Stuck in recovery mode](https://github.com/airsquared/blobsaver/wiki/Stuck-in-recovery-mode)
