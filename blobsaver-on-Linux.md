@@ -3,6 +3,20 @@ You may get an error about being unable to load native libraries when trying to 
 1. Make sure you have libimobiledevice and libirecovery installed.
 2. The libraries might be installed under a different directory that blobsaver hasn't detected. If the libraries are installed but you are still getting an error, try symlinking them to `/usr/lib`. For example, `ln -s /path/to/libimobiledevice.so /usr/lib`.
 
+If you get other errors or crashes when trying to read from device, try updating some of these libraries:
+* libimobiledevice
+* libirecovery
+* libplist
+* libusb (last resort, should not be needed to update)
+
+If updating doesn't work, your distribution's libraries might be old and you will have to build/install those from source.
+
+You can also try running blobsaver with sudo/root privileges or adding a udev rule for libirecovery (see issue [#459](https://github.com/airsquared/blobsaver/issues/459) for more information).
+
+If you need to get your device out of recovery and the menu item in blobsaver (Help > Exit Recovery Mode...) isn't working you can try using other tools to exit:
+* `irecovery -n` (program installed with libirecovery)
+* `futurerestore --exit-recovery` (install from [here](https://github.com/futurerestore/futurerestore))
+
 ## For ARM
 blobsaver can be installed from releases for Linux 64-bit x86 machines. If you're using a Raspberry Pi or any other architecture, you will need to compile blobsaver yourself.
 1. Download the source code for the release you want. I would recommend using the source code of the latest release instead of downloading the latest commit, which may contain bugs.
