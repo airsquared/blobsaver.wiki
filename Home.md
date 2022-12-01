@@ -7,8 +7,6 @@ Welcome to the blobsaver wiki!
 
 * [Where is blobsaver's data stored?](https://github.com/airsquared/blobsaver/wiki/Where-is-blobsaver's-data-stored%3F)
 
-* [Getting the required information](https://github.com/airsquared/blobsaver/wiki/Getting-the-required-information)
-
 * [Setting it up to run in the background](https://github.com/airsquared/blobsaver/wiki/Setting-up-the-background)
 
 * [Automatically saving blobs to the cloud\(Dropbox, Google Drive, iCloud\)](https://github.com/airsquared/blobsaver/wiki/Automatically-saving-blobs-to-the-cloud)
