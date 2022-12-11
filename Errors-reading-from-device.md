@@ -1,12 +1,13 @@
 If you get unknown errors or errors you don't understand when trying to read information from your device, try the following troubleshooting steps:
 
 - If you are on Windows, make sure you have iTunes or Apple's iOS device drivers installed
+- If you are on Linux, there is a [separate help article](https://github.com/airsquared/blobsaver/wiki/blobsaver-on-Linux#reading-from-device)
 - Reboot your computer and iOS device
 - Check if you have any USB hubs between your computer and iOS device, and try connecting your device directly or using a different hub
 - Check your cable to make sure it isn't damaged
 - Try a different USB port on your computer
 
-If you are on Linux, there is a [separate help article](https://github.com/airsquared/blobsaver/wiki/blobsaver-on-Linux#reading-from-device).
+
 
 If you are still having issues, you can ask for help [on discord](https://discord.gg/96wCSnwYVX), post a question [on reddit](https://www.reddit.com/r/jailbreak/), or create a [new GitHub issue](https://github.com/airsquared/blobsaver/issues/new/choose).
 
