@@ -10,7 +10,7 @@ If you are on Linux, there is a [separate help article](https://github.com/airsq
 
 If you are still having issues, you can ask for help [on discord](https://discord.gg/96wCSnwYVX), post a question [on reddit](https://www.reddit.com/r/jailbreak/), or create a [new GitHub issue](https://github.com/airsquared/blobsaver/issues/new/choose).
 
-# If your device gets stuck in recovery mode
+## If your device gets stuck in recovery mode
 Don't worry if your device gets stuck in recovery mode while trying to read the APNonce; there are multiple ways to exit. blobsaver does not modify your device in any way, and uses a safe method to get into recovery mode so you will never get permanently stuck.
 
 The first thing to try is the "Exit Recovery Mode..." option in the Help menu. If this fails you can try other programs to help you exit.
