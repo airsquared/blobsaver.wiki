@@ -3,9 +3,11 @@ You may get an error about being unable to load native libraries when trying to 
 1. Make sure you have libimobiledevice and libirecovery installed.
 2. The libraries might be installed under a different directory that blobsaver hasn't detected. If the libraries are installed but you are still getting an error, try symlinking them to `/usr/lib`. For example, `ln -s /path/to/libimobiledevice.so /usr/lib`.
 
+If you are building and installing libirecovery from source, make sure to pass the `--with-udev` argument to `./autogen.sh` or `./configure`.
+
 If you get other errors or crashes when trying to read from device, try updating some of these libraries:
 * libimobiledevice
-* libirecovery
+* libirecovery (try building it from source)
 * libplist
 * libusb (last resort, should not be needed to update)
 
