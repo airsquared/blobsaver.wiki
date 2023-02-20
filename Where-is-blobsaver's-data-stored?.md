@@ -1,3 +1,5 @@
+It's recommended to export your saved devices to an XML file from the "File" menu. If you can't do this, then find the files here:
+
 macOS:
 
 ```
