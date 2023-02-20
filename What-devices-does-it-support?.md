@@ -1,4 +1,5 @@
 * iPhone (iOS)
-* iPad (iOS)
+* iPad (iPadOS)
 * iPod (iOS)
 * AppleTV (tvOS)
+* T2 Macs (bridgeOS)
