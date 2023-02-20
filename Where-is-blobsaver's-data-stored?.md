@@ -14,4 +14,4 @@ Linux:
 ```
 
 
-If you're unable to find it, find where does the Java Preferences API store preferences on your OS.
+If you're unable to find it, search for where the Java Preferences API stores preferences on your OS.
