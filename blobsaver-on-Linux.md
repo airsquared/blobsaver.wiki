@@ -18,12 +18,7 @@ You can also try running blobsaver with sudo/root privileges or adding a udev ru
 If you need to get your device out of recovery and the menu item in blobsaver (Help > Exit Recovery Mode...) isn't working you can try using [other tools](https://github.com/airsquared/blobsaver/wiki/Errors-reading-from-device#if-your-device-gets-stuck-in-recovery-mode).
 
 ## For ARM
-blobsaver can be installed from releases for Linux 64-bit x86 machines. If you're using a Raspberry Pi or any other architecture, you will need to compile blobsaver yourself.
-1. Download the source code for the release you want. I would recommend using the source code of the latest release instead of downloading the latest commit, which may contain bugs.
-2. Download tsschecker for your architecture from [here](https://github.com/1Conan/tsschecker/releases) and replace the file in `dist/linux/tsschecker` with your tsschecker compiled for ARM.
-3. Install JDK 19 on your machine.
-4. Install the libraries `libimobiledevice` and `libirecovery`, which should be in your distribution's default repositories.
-5. Run `./gradlew build` in the root of the repository and you should have the the compiled files in the directory `build/distributions`
+blobsaver can be installed from releases for Linux 64-bit x86 machines. If you're using a Raspberry Pi or any other architecture, you will need to compile blobsaver yourself. Build instructions are [here](https://github.com/airsquared/blobsaver/wiki/Building).
 
 ## Auto-saving blobs in the background
 
