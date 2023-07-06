@@ -6,8 +6,7 @@ The first time you open the application you will need to right-click (or control
 
 If this still doesn't work you can also manually remove the quarantine attribute on the app from the terminal:
 
-    xattr -rd com.apple.quarantine /Applications/blobsaver.app
+    xattr -cr /Applications/blobsaver.app
 
 
 
-**Note:** Removing blobsaver from quarantine might expose it to COVID-19 /s
