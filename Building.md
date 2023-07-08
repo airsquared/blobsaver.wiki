@@ -12,6 +12,7 @@ You can supply additional arguments to the build:
 - `-PnoCompress=true`: don't compress the java bytecode and keep debug information, useful for debugging
 - `-PnoConsole=false`: (windows only) show console by default when running app
 - `-PinstallerType=[value]`: [value] can be one of:
+    - `zip`
     - `portable`: (windows only) don't build installer; application directory will be built to `build/jpackage` instead
     - `tar.gz`: (linux only)
     - `deb`: (linux only)
