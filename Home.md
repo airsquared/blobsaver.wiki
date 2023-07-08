@@ -5,6 +5,8 @@ Welcome to the blobsaver wiki!
 
 * [What are blobs and why do you need them?](https://github.com/airsquared/blobsaver/wiki/What-are-blobs-and-why-do-you-need-them%3F)
 
+* [Compiling blobsaver](https://github.com/airsquared/blobsaver/wiki/Building)
+
 * [Where is blobsaver's data stored?](https://github.com/airsquared/blobsaver/wiki/Where-is-blobsaver's-data-stored%3F)
 
 * [Setting it up to run in the background](https://github.com/airsquared/blobsaver/wiki/Setting-up-the-background)
