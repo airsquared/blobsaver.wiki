@@ -6,17 +6,18 @@ Follow these instructions to build blobsaver yourself:
     - `dist/macos/Contents/MacOS/tsschecker` (macOS)
     - `dist/windows/files/lib/tsschecker.exe` (Windows).
 4. On any Linux platform or not one of the aforementioned platforms, install the libraries `libimobiledevice` and `libirecovery`, which should be in your distribution's default repositories.
-5. Run `./gradlew build` in the root of the repository and you should have the the compiled files in the directory `build/distributions`
+5. Run `./gradlew assemble` in the root of the repository and you should have the compiled installers in the directory `build/distributions`
 
 You can supply additional arguments to the build:
 - `-PnoCompress=true`: don't compress the java bytecode and keep debug information, useful for debugging
 - `-PnoConsole=false`: (windows only) show console by default when running app
 - `-PinstallerType=[value]`: [value] can be one of:
     - `zip`
-    - `portable`: (windows only) don't build installer; application directory will be built to `build/jpackage` instead
-    - `tar.gz`: (linux only)
+    - `tgz`
     - `deb`: (linux only)
     - `rpm`: (linux only)
     - `pkg`: (mac only) build pkg installer
 
-For example: `./gradlew build -PnoCompress=true -PnoConsole=false -PinstallerType=portable`
+For example: `./gradlew build -PnoCompress=true -PnoConsole=false -PinstallerType=zip`
+
+If you don't want to build an installer and just want the directory, run `./gradlew jpackageImage` instead and you will find the files in `build/jpackage`.
