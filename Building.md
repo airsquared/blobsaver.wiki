@@ -1,5 +1,5 @@
 Follow these instructions to build blobsaver yourself:
-1. Install JDK 19 on your machine.
+1. Install JDK 21 on your machine.
 2. Download the source code for the release you want, or from master.
 3. If you are building for a platform that's not macOS (Intel/Apple Silicon), Windows (x86_64), or Linux (x86_64), download tsschecker for your architecture from [here](https://github.com/1Conan/tsschecker/releases) and replace the file in the correct location for your platform:
     - `dist/linux/tsschecker` (Linux)
