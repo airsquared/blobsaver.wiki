@@ -21,3 +21,7 @@ You can supply additional arguments to the build:
 For example: `./gradlew build -PnoCompress=true -PnoConsole=false -PinstallerType=zip`
 
 If you don't want to build an installer and just want the directory, run `./gradlew jpackageImage` instead and you will find the files in `build/jpackage`.
+
+# Development
+
+The recommended IDE to use for developing blobsaver is [IntelliJ IDEA](https://www.jetbrains.com/idea/). The repository includes IntelliJ run configurations so you can just select your OS from the run dropdown to run.
