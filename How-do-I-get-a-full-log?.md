@@ -11,7 +11,7 @@ To get a complete log from when blobsaver launches, follow these steps. This is 
 3. Press enter.
 4. All of the logs will appear in the window as blobsaver is running. Once closing blobsaver, you can then select all then copy and paste it into a bug report.
 
-## macOS:
+## macOS
 
 1. Find where you installed blobsaver and right click and click "Show Package Contents":
 
