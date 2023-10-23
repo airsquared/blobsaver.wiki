@@ -11,4 +11,4 @@ Optional(recommended): [Automatically upload saved blobs to the cloud](https://g
 8. Optionally, change the frequency to check for new blobs.
 9. Hit `Start background` and you can now close the app. Blobs will be saved automatically in the background at the frequency you set.
 
-blobsaver doesn't actually run all the time in the background, and is only activated when it is time to save blobs to avoid wasting system resources. This is done using the OS's native scheduler (Launch Agents on macOS, Task Scheduler on Windows, systemd timers on Linux).
+blobsaver doesn't actually run all the time in the background, and is only activated when it is time to save blobs to avoid wasting system resources. This is done using the OS's native scheduler (Launch Agents on macOS, Task Scheduler on Windows, systemd timers on Linux). There will not be any icons or notifications in the task bar/status bar because there is no process running.
