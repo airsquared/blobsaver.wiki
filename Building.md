@@ -24,4 +24,4 @@ If you don't want to build an installer and just want the directory, run `./grad
 
 # Development
 
-The recommended IDE to use for developing blobsaver is [IntelliJ IDEA](https://www.jetbrains.com/idea/). The repository includes IntelliJ run configurations so you can just select your OS from the run dropdown to run.
+The recommended IDE to use for developing blobsaver is [IntelliJ IDEA](https://www.jetbrains.com/idea/). The repository includes IntelliJ run configurations so you can just select your OS from the run dropdown to run. For other IDEs or from the command line, you can use the Gradle `run` and `test` tasks: `./gradlew run` or `./gradlew test`.
