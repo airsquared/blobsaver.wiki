@@ -2,6 +2,7 @@ If you get unknown errors or errors you don't understand when trying to read inf
 
 - If you are on Windows, make sure you have iTunes or Apple's iOS device drivers installed
     - [Direct download link](https://www.apple.com/itunes/download/win64)
+    - Try reinstalling these drivers if still facing issues
 - If you are on Linux, there is a [separate help article](https://github.com/airsquared/blobsaver/wiki/blobsaver-on-Linux#reading-from-device)
 - Read from device is not supported on macOS versions <= 10.14 (Mojave or lower) (see [#428](https://github.com/airsquared/blobsaver/issues/428) for more information)
 - Reboot your computer and iOS device
