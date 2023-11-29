@@ -8,7 +8,7 @@ If you get unknown errors or errors you don't understand when trying to read inf
 - Check if you have any USB hubs between your computer and iOS device, and try connecting your device directly or using a different hub
 - Check your cable to make sure it isn't damaged
 - Try a different USB port on your computer
-
+- If you are connecting directly to a USB-C port, try using a USB-A cable.
 
 
 If you are still having issues, you can ask for help [on discord](https://discord.gg/96wCSnwYVX), post a question [on reddit](https://www.reddit.com/r/jailbreak/), or create a [new GitHub issue](https://github.com/airsquared/blobsaver/issues/new/choose).
@@ -24,3 +24,5 @@ GUI programs:
 CLI programs:
 * `irecovery -n` (installed with [libirecovery](https://github.com/libimobiledevice/libirecovery))
 * `futurerestore --exit-recovery` (install from [here](https://github.com/futurerestore/futurerestore))
+
+If none of these programs work, you likely have issues with your USB cable/connection (see above).
